@@ -1,5 +1,5 @@
 # SAT Forge
-
+# https://yanai-ai.github.io/YANAI-STUDY/
 SAT Forge is a static, browser-only SAT practice app. It runs directly from GitHub Pages: no build command, Node.js installation, server, account, or backend is required. Study history and custom decks stay in the browser's `localStorage`; uploaded study files are read on-device with `FileReader` and are not sent anywhere by the app.
 
 ## Included files
